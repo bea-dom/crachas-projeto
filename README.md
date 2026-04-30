@@ -31,8 +31,7 @@ Coloque o arquivo em:
 
 ```Nome| Turma | Grupo | Tablet | Senha```
 
-📎 Modelo de planilha:  
-👉 *(inserir link aqui)*
+[📎 Modelo de planilha: ](https://docs.google.com/spreadsheets/d/1Trox-eWn5v4AvWDuXdZnV1s-0IkPUWyK/edit?usp=sharing&ouid=110767095383224114810&rtpof=true&sd=true) 
 
 ---
 
@@ -47,7 +46,9 @@ python src/main.py
 ---
 ### 3. Saídas geradas
 output/crachas/ → imagens individuais
+
 crachas.pdf → PDF para impressão
+
 gabarito.pdf → folha de apoio por grupo
 
 ---
@@ -67,15 +68,27 @@ Linha X: descrição do erro
 ---
 ## 📁 Estrutura do projeto
 crachas-projeto/
+
 ├── src/
+
 │   ├── main.py
+
 │   ├── gerador.py
+
 │   ├── validacao.py
+
 │   └── config.py
+
 ├── assets/
+
 │   ├── modelo.png
+
 │   └── formas/
+
 ├── data/
+
 ├── output/
+
 ├── .gitignore
+
 └── README.md
